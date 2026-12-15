@@ -20,7 +20,7 @@ class AeroplanesAPI(BaseAPI):
         """Получает данные о воздушных судах в воздушном пространстве указанной страны."""
 
         headers_nominatim = {
-            "User-Agent": "flight-tracker/1.0",
+            "User-Agent": "flight-tracker/2.0",
         }
 
         params_nominatim = {
