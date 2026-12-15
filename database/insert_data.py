@@ -3,8 +3,8 @@ from contextlib import closing
 import psycopg2
 
 from database.db_config import params
-from src.aeroplane import Aeroplane
-from src.api_classes import api
+from aeroplane.aeroplane_class import Aeroplane
+from aeroplane.api_classes import api
 
 
 def insert_countries() -> None:
